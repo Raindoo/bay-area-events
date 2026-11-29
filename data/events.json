@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-15T15:00:00.000Z",
+  "generatedAt": "2026-11-29T15:00:00.000Z",
   "events": [
     {
       "id": "evt-008",
@@ -810,14 +810,14 @@
         }
       ],
       "opportunity": {
-        "applicationStatus": "rolling",
+        "applicationStatus": "unknown",
         "deadline": null,
         "fee": null,
-        "eligibility": "Prepared-food sellers are considered; Foodwise prefers organic, regional ingredients and at least two years of relevant experience. Products undergo review and tasting.",
+        "eligibility": "Prepared-food sellers are considered; Foodwise prefers organic, regional ingredients and at least two years of relevant experience. Products undergo review and tasting. The 2027 interest form is scheduled to become available December 15, 2026; submitting it does not guarantee space.",
         "applicationUrl": "https://foodwise.org/markets/prospective-sellers/",
         "verification": {
           "status": "verified",
-          "lastVerifiedAt": "2026-08-12",
+          "lastVerifiedAt": "2026-11-29",
           "method": "generated"
         }
       },
@@ -825,7 +825,7 @@
         "officialUrl": "https://foodwise.org/markets/ferry-plaza-farmers-market/",
         "publisher": "Foodwise",
         "status": "verified",
-        "lastVerifiedAt": "2026-08-12",
+        "lastVerifiedAt": "2026-11-29",
         "verificationMethod": "generated"
       },
       "recurrence": {
