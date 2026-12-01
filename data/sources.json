@@ -734,6 +734,19 @@
         "verifies": "verified",
         "evidence": ["Other Non-Agricultural Food Purveyors can apply each year from January to March", "All prepared foods must be juried", "Come to Market"]
       }
+    },
+    {
+      "eventId": "stationery-depot-fremont-2027",
+      "occurrenceId": "stationery-depot-fremont-2027@2027-04-10",
+      "url": "https://www.sanjosemade.com/products/stationery-depot-2027-apply",
+      "enabled": true,
+      "staleAfterDays": 7,
+      "parser": {
+        "type": "evidence",
+        "targets": ["identity", "occurrence", "opportunity"],
+        "verifies": "verified",
+        "evidence": ["Stationery Depot 2027", "April 10-11, 2027", "Outdoor Food/Drink Vendor Booth ($450)", "Vendor Application Deadline is Dec. 31, 2026", "packaged food products, baked goods, desserts, snacks, coffee/tea drinks"]
+      }
     }
   ]
 }

@@ -3412,6 +3412,41 @@
         "verificationMethod": "generated"
       },
       "addedAt": "2026-11-27"
+    },
+    {
+      "id": "stationery-depot-fremont-2027",
+      "recordType": "dated_event",
+      "name": "Stationery Depot 2027",
+      "location": "Fremont Downtown Event Center, Fremont",
+      "size": "Medium",
+      "categories": ["Market", "Bakery", "Coffee", "Outdoor"],
+      "description": "San José Made and MOMENT event with an outdoor plaza marketplace for packaged food, baked goods, desserts, snacks, coffee, tea, and specialty drinks.",
+      "scheduleNote": "April 10–11, 2027, 11:00 AM–6:00 PM each day.",
+      "occurrences": [
+        {
+          "id": "stationery-depot-fremont-2027@2027-04-10",
+          "startDate": "2027-04-10",
+          "endDate": "2027-04-11",
+          "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-01"}
+        }
+      ],
+      "recurrence": null,
+      "opportunity": {
+        "applicationStatus": "open",
+        "deadline": "2026-12-31",
+        "fee": "$450 for an outdoor food/drink vendor booth; booth fee includes the health permit fee.",
+        "eligibility": "Packaged food, baked goods, desserts, snacks, coffee/tea drinks, and fruit drinks may apply; cooking booths and food trucks are not accepted.",
+        "applicationUrl": "https://www.sanjosemade.com/products/stationery-depot-2027-apply",
+        "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-01"}
+      },
+      "source": {
+        "officialUrl": "https://www.sanjosemade.com/products/stationery-depot-2027-apply",
+        "publisher": "San José Made and MOMENT",
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-01",
+        "verificationMethod": "generated"
+      },
+      "addedAt": "2026-12-01"
     }
   ]
 }
