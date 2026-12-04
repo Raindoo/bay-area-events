@@ -3329,23 +3329,23 @@
       "location": "Orinda, Walnut Creek, and Pleasant Hill, Contra Costa County",
       "size": "Large",
       "categories": ["Farmers Market", "Food", "Bakery", "Coffee", "Recurring"],
-      "description": "Vendor intake for three Contra Costa farmers markets operated by Contra Costa Farmers’ Markets.",
-      "scheduleNote": "Placement depends on product uniqueness and market-space availability.",
+      "description": "Contra Costa Farmers’ Markets invites producers who make what they sell to apply for placement at its recurring farmers markets.",
+      "scheduleNote": "Market placement depends on product uniqueness, available space, and organizer selection.",
       "occurrences": [],
       "recurrence": null,
       "opportunity": {
         "applicationStatus": "unknown",
         "deadline": null,
         "fee": "$65 non-refundable application fee; agricultural producers apply for free.",
-        "eligibility": "Producers must grow or make what they bring; resale is not permitted. Local businesses may apply to the sponsorship program, which is promotion-only and does not permit sales.",
+        "eligibility": "Producers must grow or make what they sell; resale is not permitted. Approved participants provide their own 10×10 pop-up tent, tent weights, and table.",
         "applicationUrl": "https://www.cccfm.org/join-the-market/",
-        "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-11-26"}
+        "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-04"}
       },
       "source": {
         "officialUrl": "https://www.cccfm.org/join-the-market/",
         "publisher": "Contra Costa Farmers’ Markets",
         "status": "verified",
-        "lastVerifiedAt": "2026-11-26",
+        "lastVerifiedAt": "2026-12-04",
         "verificationMethod": "generated"
       },
       "addedAt": "2026-11-26"
