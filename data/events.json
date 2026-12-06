@@ -3447,6 +3447,41 @@
         "verificationMethod": "generated"
       },
       "addedAt": "2026-12-01"
+    },
+    {
+      "id": "bay-area-book-festival-bookworm-2027",
+      "recordType": "dated_event",
+      "name": "Bay Area Book Festival: Bookworm Block Party Outdoor Fair",
+      "location": "Allston Way and MLK Civic Center Park, Berkeley",
+      "size": "Large",
+      "categories": ["Cultural Festival", "Market", "Food", "Outdoor"],
+      "description": "Bay Area Book Festival outdoor fair with an eclectic food court; food vendors are an explicit exception to the literary-only exhibitor rule.",
+      "scheduleNote": "Sunday, June 6, 2027.",
+      "occurrences": [
+        {
+          "id": "bay-area-book-festival-bookworm-2027@2027-06-06",
+          "startDate": "2027-06-06",
+          "endDate": "2027-06-06",
+          "verification": {"status": "partial", "method": "generated", "lastVerifiedAt": "2026-12-06"}
+        }
+      ],
+      "recurrence": null,
+      "opportunity": {
+        "applicationStatus": "open",
+        "deadline": null,
+        "fee": null,
+        "eligibility": "Food vendors may apply for the Sunday Bookworm Block Party; applying does not guarantee acceptance.",
+        "applicationUrl": "https://www.baybookfest.org/become-a-bookworm-block-party-exhibitor/",
+        "verification": {"status": "partial", "method": "generated", "lastVerifiedAt": "2026-12-06"}
+      },
+      "source": {
+        "officialUrl": "https://www.baybookfest.org/outdoorfair2027/",
+        "publisher": "Bay Area Book Festival",
+        "status": "partial",
+        "lastVerifiedAt": "2026-12-06",
+        "verificationMethod": "generated"
+      },
+      "addedAt": "2026-12-06"
     }
   ]
 }

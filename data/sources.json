@@ -747,6 +747,19 @@
         "verifies": "verified",
         "evidence": ["Stationery Depot 2027", "April 10-11, 2027", "Outdoor Food/Drink Vendor Booth ($450)", "Vendor Application Deadline is Dec. 31, 2026", "packaged food products, baked goods, desserts, snacks, coffee/tea drinks"]
       }
+    },
+    {
+      "eventId": "bay-area-book-festival-bookworm-2027",
+      "occurrenceId": "bay-area-book-festival-bookworm-2027@2027-06-06",
+      "url": "https://www.baybookfest.org/outdoorfair2027/",
+      "enabled": true,
+      "staleAfterDays": 7,
+      "parser": {
+        "type": "evidence",
+        "targets": ["identity", "occurrence", "opportunity"],
+        "verifies": "partial",
+        "evidence": ["Bookworm Block Party Outdoor Fair", "Sunday, June 6", "food court", "Food vendors", "Applying does not guarantee acceptance"]
+      }
     }
   ]
 }
