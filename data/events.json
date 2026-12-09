@@ -3482,6 +3482,33 @@
         "verificationMethod": "generated"
       },
       "addedAt": "2026-12-06"
+    },
+    {
+      "id": "program-foodwise-prospective-sellers-2027",
+      "recordType": "vendor_network",
+      "name": "Foodwise Farmers Markets Prospective Seller Program 2027",
+      "location": "San Francisco: Ferry Plaza, Alemany, and Mission Community markets",
+      "size": "Large",
+      "categories": ["Farmers Market", "Food", "Bakery", "Coffee", "Recurring"],
+      "description": "Foodwise seller-intake program for independent producers and prepared-food vendors across three San Francisco farmers markets.",
+      "scheduleNote": "Market participation is assigned by Foodwise; 2027 prospective-seller interest intake is scheduled to begin December 15, 2026.",
+      "occurrences": [],
+      "opportunity": {
+        "applicationStatus": "unknown",
+        "deadline": null,
+        "fee": null,
+        "eligibility": "Foodwise considers prepared-food vendors and producers; prepared food is subject to blind tasting, and space is limited and not guaranteed.",
+        "applicationUrl": "https://foodwise.org/markets/prospective-sellers",
+        "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-09"}
+      },
+      "source": {
+        "officialUrl": "https://foodwise.org/markets/prospective-sellers",
+        "publisher": "Foodwise",
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-09",
+        "verificationMethod": "generated"
+      },
+      "addedAt": "2026-12-09"
     }
   ]
 }
