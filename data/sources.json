@@ -760,6 +760,18 @@
         "verifies": "partial",
         "evidence": ["Bookworm Block Party Outdoor Fair", "Sunday, June 6", "food court", "Food vendors", "Applying does not guarantee acceptance"]
       }
+    },
+    {
+      "eventId": "program-foodwise-prospective-sellers-2027",
+      "url": "https://foodwise.org/markets/prospective-sellers",
+      "enabled": true,
+      "staleAfterDays": 7,
+      "parser": {
+        "type": "evidence",
+        "targets": ["identity", "opportunity"],
+        "verifies": "verified",
+        "evidence": ["Ferry Plaza Farmers Market", "Mission Community Market", "Alemany Farmers Market", "prepared food", "2027 Prospective Seller Interest Form will be available starting December 15, 2026"]
+      }
     }
   ]
 }
