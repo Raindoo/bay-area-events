@@ -1017,7 +1017,7 @@
         "Recurring"
       ],
       "description": "Monthly downtown street party with an official call for San Francisco food and retail vendors.",
-      "scheduleNote": "First Thursday through December 2026, 5–10 PM.",
+      "scheduleNote": "First Thursday through December 2027, 5–10 PM.",
       "occurrences": [
         {
           "id": "dftsf-2026@2026-08-06",
@@ -1068,19 +1068,25 @@
             "method": "generated",
             "lastVerifiedAt": "2026-07-14"
           }
-        }
+        },
+        {"id":"dftsf-2026@2027-01-07","startDate":"2027-01-07","endDate":"2027-01-07","verification":{"status":"partial","method":"generated","lastVerifiedAt":"2026-12-10"}},
+        {"id":"dftsf-2026@2027-02-04","startDate":"2027-02-04","endDate":"2027-02-04","verification":{"status":"partial","method":"generated","lastVerifiedAt":"2026-12-10"}},
+        {"id":"dftsf-2026@2027-03-04","startDate":"2027-03-04","endDate":"2027-03-04","verification":{"status":"partial","method":"generated","lastVerifiedAt":"2026-12-10"}},
+        {"id":"dftsf-2026@2027-04-01","startDate":"2027-04-01","endDate":"2027-04-01","verification":{"status":"partial","method":"generated","lastVerifiedAt":"2026-12-10"}},
+        {"id":"dftsf-2026@2027-05-06","startDate":"2027-05-06","endDate":"2027-05-06","verification":{"status":"partial","method":"generated","lastVerifiedAt":"2026-12-10"}},
+        {"id":"dftsf-2026@2027-06-03","startDate":"2027-06-03","endDate":"2027-06-03","verification":{"status":"partial","method":"generated","lastVerifiedAt":"2026-12-10"}}
       ],
       "recurrence": {
         "frequency": "monthly",
         "startDate": "2026-08-01",
-        "endDate": "2026-12-31",
+        "endDate": "2027-12-31",
         "byWeekdays": [
           "TH"
         ],
         "weekOfMonth": 1,
         "exceptions": [],
         "horizonDays": 180,
-        "summary": "First Thursday monthly through December 2026, 5–10 PM.",
+        "summary": "First Thursday monthly through December 2027, 5–10 PM.",
         "verification": {
           "status": "partial",
           "method": "generated",
@@ -1091,7 +1097,7 @@
         "applicationStatus": "unknown",
         "deadline": null,
         "fee": null,
-        "eligibility": "Food and retail celebrating San Francisco; the login-gated portal does not publicly prove application availability.",
+        "eligibility": "Food and retail celebrating San Francisco; vendor call is published by Into The Streets.",
         "applicationUrl": "https://managemymarket.com/Vendorsv2/MarketApp2.aspx?apply=1&marketID=8358",
         "verification": {
           "status": "partial",
