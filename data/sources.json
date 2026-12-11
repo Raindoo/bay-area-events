@@ -772,6 +772,19 @@
         "verifies": "verified",
         "evidence": ["Ferry Plaza Farmers Market", "Mission Community Market", "Alemany Farmers Market", "prepared food", "2027 Prospective Seller Interest Form will be available starting December 15, 2026"]
       }
+    },
+    {
+      "eventId": "lakefest-oakland-2027",
+      "occurrenceId": "lakefest-oakland-2027@2027-06-26",
+      "url": "https://lakefestoakland.com/vendors/",
+      "enabled": true,
+      "staleAfterDays": 7,
+      "parser": {
+        "type": "evidence",
+        "targets": ["identity", "occurrence", "opportunity"],
+        "verifies": "verified",
+        "evidence": ["LakeFest Oakland is expanding to two days", "Saturday, June 26th, and Sunday, June 27th, 2027", "food and beverage vendors", "All vendors must commit to participating on both festival days", "Vendor applications, pricing, and application deadlines are COMING SOON"]
+      }
     }
   ]
 }
