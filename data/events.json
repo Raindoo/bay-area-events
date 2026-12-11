@@ -3515,6 +3515,41 @@
         "verificationMethod": "generated"
       },
       "addedAt": "2026-12-09"
+    },
+    {
+      "id": "lakefest-oakland-2027",
+      "recordType": "dated_event",
+      "name": "LakeFest Oakland 2027",
+      "location": "Lake Merritt, Oakland",
+      "size": "Large",
+      "categories": ["Community Festival", "Market", "Food", "Coffee", "Outdoor"],
+      "description": "Two-day Lake Merritt festival inviting local food and beverage vendors to operate vendor spaces.",
+      "scheduleNote": "Saturday–Sunday, June 26–27, 2027; food-vendor load-in is Friday, June 25, 2027, time to be announced.",
+      "occurrences": [
+        {
+          "id": "lakefest-oakland-2027@2027-06-26",
+          "startDate": "2027-06-26",
+          "endDate": "2027-06-27",
+          "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-11"}
+        }
+      ],
+      "recurrence": null,
+      "opportunity": {
+        "applicationStatus": "unknown",
+        "deadline": null,
+        "fee": null,
+        "eligibility": "Local businesses and food and beverage vendors may apply; all vendors must commit to both festival days. Food vendors must load in on June 25.",
+        "applicationUrl": "https://lakefestoakland.com/vendors/",
+        "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-11"}
+      },
+      "source": {
+        "officialUrl": "https://lakefestoakland.com/vendors/",
+        "publisher": "LakeFest Oakland",
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-11",
+        "verificationMethod": "generated"
+      },
+      "addedAt": "2026-12-11"
     }
   ]
 }
