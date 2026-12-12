@@ -785,6 +785,18 @@
         "verifies": "verified",
         "evidence": ["LakeFest Oakland is expanding to two days", "Saturday, June 26th, and Sunday, June 27th, 2027", "food and beverage vendors", "All vendors must commit to participating on both festival days", "Vendor applications, pricing, and application deadlines are COMING SOON"]
       }
+    },
+    {
+      "eventId": "program-downtown-palo-alto-farmers-market",
+      "url": "https://www.pafarmersmarket.org/vendor-apps",
+      "enabled": true,
+      "staleAfterDays": 7,
+      "parser": {
+        "type": "evidence",
+        "targets": ["identity", "opportunity"],
+        "verifies": "verified",
+        "evidence": ["Sell at our market!", "Interested in selling at our market?", "fresh produce and other agricultural products", "locally produced foods/beverages", "Fill out the below info"]
+      }
     }
   ]
 }
