@@ -3550,6 +3550,34 @@
         "verificationMethod": "generated"
       },
       "addedAt": "2026-12-11"
+    },
+    {
+      "id": "program-downtown-palo-alto-farmers-market",
+      "recordType": "vendor_network",
+      "name": "Downtown Palo Alto Farmers’ Market Vendor Program",
+      "location": "Downtown Palo Alto, Palo Alto",
+      "size": "Medium",
+      "categories": ["Farmers Market", "Food", "Bakery", "Coffee", "Recurring"],
+      "description": "Vendor intake for locally produced foods and beverages at the Downtown Palo Alto Farmers’ Market.",
+      "scheduleNote": "Weekly market schedule is maintained by the market operator; placement depends on product fit and organizer review.",
+      "occurrences": [],
+      "recurrence": null,
+      "opportunity": {
+        "applicationStatus": "rolling",
+        "deadline": null,
+        "fee": null,
+        "eligibility": "Applicants must already be set up to sell at certified farmers markets; the market evaluates locally produced foods and beverages.",
+        "applicationUrl": "https://www.pafarmersmarket.org/vendor-apps",
+        "verification": {"status": "verified", "method": "generated", "lastVerifiedAt": "2026-12-12"}
+      },
+      "source": {
+        "officialUrl": "https://www.pafarmersmarket.org/vendor-apps",
+        "publisher": "Downtown Palo Alto Farmers’ Market",
+        "status": "verified",
+        "lastVerifiedAt": "2026-12-12",
+        "verificationMethod": "generated"
+      },
+      "addedAt": "2026-12-12"
     }
   ]
 }
